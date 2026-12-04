@@ -1,0 +1,17 @@
+{
+  "name": "proyecto_node_inventario",
+  "version": "1.0.0",
+  "description": "API REST para administrar el inventario de un aventurero",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
